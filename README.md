@@ -50,3 +50,8 @@ The gateway documents chat completions, embeddings, streaming, tool calls, webho
 - [Pricing](https://futuretoken.threatsoft.org/pricing)
 
 <!-- GitAds-Verify: 802EB46892B67DE5E158CA6AB7C16AD5 -->
+
+[![Sponsored by GitAds](https://gitads.dev/v1/ad-serve?source=syrex1013%2Ffuturetoken-examples%40github&report=1)](https://gitads.dev/v1/ad-track?source=syrex1013%2Ffuturetoken-examples%40github)
+
+[![Report](https://gitads.dev/report-ad-flag.svg)](https://gitads.dev/report-ad?source=syrex1013%2Ffuturetoken-examples%40github "Report this sponsored post")
+
