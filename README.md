@@ -48,3 +48,5 @@ The gateway documents chat completions, embeddings, streaming, tool calls, webho
 - [Authentication and key limits](https://futuretoken.threatsoft.org/docs/authentication)
 - [Streaming](https://futuretoken.threatsoft.org/docs/streaming)
 - [Pricing](https://futuretoken.threatsoft.org/pricing)
+
+<!-- GitAds-Verify: 802EB46892B67DE5E158CA6AB7C16AD5 -->
